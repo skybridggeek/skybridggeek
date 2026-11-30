@@ -29,7 +29,7 @@ I'm interested in the intersection of **business, technology, and innovation**. 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=skybridggeek&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" height="160" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api?username=skybridggeek&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&custom_title=My%20GitHub%20Stats" height="160" alt="My GitHub Stats" />
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=skybridggeek&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" height="160" alt="Most used languages" />
 
