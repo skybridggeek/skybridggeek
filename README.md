@@ -12,36 +12,12 @@ I'm interested in the intersection of **business, technology, and innovation**. 
 
 ---
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+<div align="center">
 
-### Currently Exploring
+<a href="https://github.com/skybridggeek/scope-lens"><img src="./exploring.svg" width="400" alt="Currently Exploring: Artificial Intelligence and AI-powered applications; Business management and digital transformation; ERP and supply chain management; Working on my Bachelor's Project, SCOPE Lens" /></a>
+<img src="./tools.svg" width="400" alt="Tech and Tools: SQL, TypeScript, JavaScript, Python, React, Next.js, Tailwind CSS, Claude Code, Codex, Google AI" />
 
-- Artificial Intelligence and AI-powered applications
-- Business management and digital transformation
-- ERP and supply chain management
-- Working on my Bachelor's Project — [SCOPE Lens](https://github.com/skybridggeek/scope-lens)
-
-</td>
-<td width="50%" valign="top">
-
-### Tech & Tools
-
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=36BCF7)
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=36BCF7)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=36BCF7)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=36BCF7)
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=36BCF7)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=36BCF7)
-![Claude Code](https://img.shields.io/badge/Claude_Code-0D1117?style=for-the-badge)
-![Codex](https://img.shields.io/badge/Codex-0D1117?style=for-the-badge)
-![Google AI](https://img.shields.io/badge/Google_AI-0D1117?style=for-the-badge&logo=google&logoColor=36BCF7)
-
-</td>
-</tr>
-</table>
+</div>
 
 <div align="center">
 
