@@ -27,14 +27,6 @@ I'm interested in the intersection of **business, technology, and innovation**. 
 
 ---
 
-## Used Languages
-
-<div align="center">
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=skybridggeek&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=36BCF7&text_color=C9D1D9&cache_seconds=86400)](https://github.com/skybridggeek)
-
-</div>
-
 ### Contribution Graph
 
 <div align="center">
