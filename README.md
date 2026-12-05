@@ -2,13 +2,13 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Management+Student;Business+%26+Technology;Building+with+Purpose" alt="Management Student; Business & Technology; Building with Purpose" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Management+Student;Business+%26+Technology;Building+Practical+Solutions;Exploring+AI+%26+Innovation" alt="Typing introduction" />
 
 </div>
 
 **Management Student**
 
-I'm interested in the intersection of **business, technology, and innovation**. I enjoy turning real-world problems into practical software solutions and exploring how technology and AI can improve the way businesses work.
+I'm interested in the intersection of **business, technology, and innovation**. I enjoy turning real-world problems into practical software solutions and exploring how technology and AI can improve how organizations operate.
 
 ## Currently Exploring
 
@@ -27,13 +27,15 @@ I'm interested in the intersection of **business, technology, and innovation**. 
 
 ---
 
+## Used Languages
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=skybridggeek&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&custom_title=My%20GitHub%20Stats&cache_seconds=86400" height="160" alt="My GitHub Stats" />
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=skybridggeek&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=36BCF7&text_color=C9D1D9&cache_seconds=86400)](https://github.com/skybridggeek)
 
 </div>
 
-###  Contribution Graph
+### Contribution Graph
 
 <div align="center">
 
