@@ -31,11 +31,9 @@ I'm interested in the intersection of **business, technology, and innovation**. 
 
 <img src="https://github-readme-stats.vercel.app/api?username=skybridggeek&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&custom_title=My%20GitHub%20Stats&cache_seconds=86400" height="160" alt="My GitHub Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=skybridggeek&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&cache_seconds=86400" height="160" alt="Most used languages" />
-
 </div>
 
-### 🐍 Contribution Graph
+###  Contribution Graph
 
 <div align="center">
 
